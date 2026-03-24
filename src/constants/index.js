@@ -59,8 +59,8 @@ const achievements = [
     date: "May 2024",
     points: ["Responsive Web Design", "JavaScript"],
     credential: [
-      "https://www.youtube.com/@heygenzcoder",
-      "https://www.youtube.com/@heygenzcoder",
+      "https://www.youtube.com/@miracle girl",
+      "https://www.youtube.com/@miracle girl",
     ],
   },
   {
